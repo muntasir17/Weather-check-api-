@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Check</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-indigo-700 via-purple-600 to-pink-500 min-h-screen flex flex-col items-center justify-center px-4">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+ 
+<div class="bg-white/10 backdrop-blur-xl rounded-2xl shadow-xl p-8 max-w-md w-full text-center border border-white/20 conta">
+<h1 class="text-4xl font-bold text-white mb-2">🌤️ Weather Now</h1>
+<p class="text-sm text-purple-100 mb-6">Get real-time weather updates by city</p>
+<input type="text" placeholder="Enter city name..." class="inp w-full px-4 py-3 bg-white/20 text-white placeholder-white/70 border border-white/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-300 transition"required/>
+<button class="btn w-full bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 rounded-lg transition duration-300 cursor-pointer my-[5px]">🔍 Check Weather</button>
+<h1 class="res text-center text-[18px] text-yellow-300"></h1>
+</div>
+<div class="tempCOntainer hidden mt-10 text-white text-[17px] font-medium space-y-4 bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-500 bg-opacity-30 backdrop-blur-lg rounded-3xl shadow-2xl p-8 max-w-md text-center border border-white/30 w-[380px]">
+<img src="https://cdn-icons-png.flaticon.com/128/6218/6218295.png" alt="Weather Icon" class="object-cover block mx-auto w-[120px] h-[120px] drop-shadow-lg">
+<h1 class="tempText text-center text-[52px] font-semibold text-white tracking-tight"></h1>
+<h1 class="placeText text-center text-[36px] font-bold tracking-widest text-white/90"></h1>
+<div class="flex justify-around items-center mt-6 gap-6">
+<div class="flex flex-col items-center">
+<img src="https://cdn-icons-png.flaticon.com/128/18664/18664763.png" alt="Humidity Icon" class="w-[40px] h-[40px] mb-2 drop-shadow-md">
+<h1 class="text-sm text-white/80"></h1>
+<h1 class="humidyText text-lg font-semibold text-white"></h1>
+</div>
+<div class="flex flex-col items-center">
+<img src="https://cdn-icons-png.flaticon.com/128/11742/11742598.png" alt="Wind Icon" class="w-[40px] h-[40px] mb-2 drop-shadow-md">
+<h1 class="text-sm text-white/80"> </h1>
+<h1 class="speedText text-lg font-semibold text-white"></h1>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
